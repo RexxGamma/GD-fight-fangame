@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dltsfe54n1svo"]
+
+[ext_resource type="Texture2D" uid="uid://c3karxg453g0" path="res://GD assets/dropRing_01_001.png" id="1_16e6y"]
+[ext_resource type="Script" uid="uid://bv6xmrklb4h24" path="res://Black_Orb_attack.gd" id="2_dcx6d"]
+
+[node name="Node2D" type="Node2D" unique_id=1554621261]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=215074710]
+texture = ExtResource("1_16e6y")
+script = ExtResource("2_dcx6d")

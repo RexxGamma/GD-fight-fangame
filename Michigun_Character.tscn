@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://cersjxai7caca"]
+
+[ext_resource type="Texture2D" uid="uid://fv13nb7by60" path="res://cubes/Michigun.png" id="1_8sp6f"]
+[ext_resource type="Script" uid="uid://doifl2m0vabx4" path="res://michigun_character.gd" id="1_iq0xs"]
+[ext_resource type="Shader" uid="uid://dxjqxlrlietau" path="res://player.gdshader" id="2_cohtl"]
+[ext_resource type="Texture2D" uid="uid://cvn7lqgac7js2" path="res://GD assets/square.png" id="3_0go1k"]
+[ext_resource type="PackedScene" uid="uid://3pvqeoudcov2" path="res://hurtbox.tscn" id="4_cohtl"]
+[ext_resource type="PackedScene" uid="uid://dn723mo5310qe" path="res://cornerbox.tscn" id="5_kv7b7"]
+[ext_resource type="PackedScene" uid="uid://dm02aekomdmjq" path="res://hitbox_q.tscn" id="6_057dr"]
+[ext_resource type="PackedScene" uid="uid://l5fp0vimirsj" path="res://hitboxx_s.tscn" id="7_bqikw"]
+[ext_resource type="Texture2D" uid="uid://b7qeqdr4fachi" path="res://Death_effects/EX_2/playerExplosion_02_001.png" id="8_foet7"]
+[ext_resource type="Texture2D" uid="uid://vr48x0n61khw" path="res://Death_effects/EX_2/playerExplosion_02_002.png" id="9_jqxcu"]
+[ext_resource type="Texture2D" uid="uid://d065w166cg2fc" path="res://Death_effects/EX_2/playerExplosion_02_003.png" id="10_dsjnt"]
+[ext_resource type="Texture2D" uid="uid://ordfwstorhq3" path="res://Death_effects/EX_2/playerExplosion_02_004.png" id="11_6h7aq"]
+[ext_resource type="Texture2D" uid="uid://daw6fidjnkt5v" path="res://Death_effects/EX_2/playerExplosion_02_005.png" id="12_0ll7q"]
+[ext_resource type="Texture2D" uid="uid://dmst0xjtu6g3q" path="res://Death_effects/EX_2/playerExplosion_02_006.png" id="13_wftb8"]
+[ext_resource type="Texture2D" uid="uid://od6mltbla2xr" path="res://Death_effects/EX_2/playerExplosion_02_007.png" id="14_042fe"]
+[ext_resource type="Texture2D" uid="uid://k2bmm17sn33i" path="res://Death_effects/EX_2/playerExplosion_02_008.png" id="15_r8i81"]
+[ext_resource type="Texture2D" uid="uid://djfs4kr8318k0" path="res://Death_effects/EX_2/playerExplosion_02_009.png" id="16_0oj4l"]
+[ext_resource type="Texture2D" uid="uid://dr8p1gxg6mbcs" path="res://Death_effects/EX_2/playerExplosion_02_010.png" id="17_1imhr"]
+[ext_resource type="Texture2D" uid="uid://bxfs2o7uaxdkt" path="res://Death_effects/EX_2/Nothing.png" id="18_ndwom"]
+[ext_resource type="AudioStream" uid="uid://7t31o2bybelv" path="res://audios/Puch_sfxV3.wav" id="19_oogyp"]
+[ext_resource type="AudioStream" uid="uid://dti6cmqfscfrg" path="res://audios/Shield_Break.wav" id="20_cwc1i"]
+[ext_resource type="AudioStream" uid="uid://cs0b155leoscj" path="res://audios/explode_11.ogg" id="22_kv7b7"]
+[ext_resource type="Texture2D" uid="uid://w6ux30txmhwg" path="res://GD assets/spike_01_001.png" id="23_057dr"]
+[ext_resource type="Texture2D" uid="uid://cco3uqhql6a2e" path="res://Own_assets/Jab_Default_attack.png" id="24_foet7"]
+[ext_resource type="Script" uid="uid://ccekdkc5t720x" path="res://Attacks_decor.gd" id="25_jqxcu"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_3w8uq"]
+blend_mode = 1
+
+[sub_resource type="Curve" id="Curve_pio81"]
+_data = [Vector2(0, 0.47191018), 0.0, 0.0, 0, 0, Vector2(1, 0.20224726), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_r1fen"]
+curve = SubResource("Curve_pio81")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7tuwt"]
+particle_flag_disable_z = true
+emission_shape_offset = Vector3(0, -1, 0)
+direction = Vector3(1, -1, 0)
+spread = 55.714
+initial_velocity_min = 120.0
+initial_velocity_max = 150.0
+gravity = Vector3(0, 98, 0)
+scale_min = 0.0
+scale_max = 0.29999998
+scale_curve = SubResource("CurveTexture_r1fen")
+color = Color(16.916626, 16.916626, 16.916626, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kv7b7"]
+shader = ExtResource("2_cohtl")
+shader_parameter/flash = 0.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_iq0xs"]
+size = Vector2(56, 59)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5tsun"]
+resource_name = "Death"
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_foet7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jqxcu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_dsjnt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_6h7aq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0ll7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wftb8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_042fe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_r8i81")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_0oj4l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1imhr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ndwom")
+}],
+"loop": false,
+"name": &"Death",
+"speed": 16.0
+}]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1725016414]
+collision_layer = 0
+script = ExtResource("1_iq0xs")
+
+[node name="WalkParticles" type="GPUParticles2D" parent="." unique_id=771692490]
+material = SubResource("CanvasItemMaterial_3w8uq")
+position = Vector2(-29, 29)
+emitting = false
+amount = 10
+sub_emitter = NodePath(".")
+texture = ExtResource("3_0go1k")
+lifetime = 0.13
+fixed_fps = 120
+visibility_rect = Rect2(-500, -200, 200, 600)
+process_material = SubResource("ParticleProcessMaterial_7tuwt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=447035162]
+material = SubResource("ShaderMaterial_kv7b7")
+scale = Vector2(0.943, 0.943)
+texture = ExtResource("1_8sp6f")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=926329137]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_iq0xs")
+
+[node name="hurtbox" parent="." unique_id=1252756364 instance=ExtResource("4_cohtl")]
+
+[node name="Cornerbox" parent="." unique_id=148317223 instance=ExtResource("5_kv7b7")]
+visible = false
+scale = Vector2(3, 3)
+
+[node name="hitboxQ" parent="." unique_id=361868385 instance=ExtResource("6_057dr")]
+
+[node name="hitboxxS" parent="." unique_id=255802759 instance=ExtResource("7_bqikw")]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=955347478]
+visible = false
+sprite_frames = SubResource("SpriteFrames_5tsun")
+animation = &"Death"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=755819697]
+
+[node name="hitsound1" type="AudioStreamPlayer" parent="." unique_id=1029981264]
+stream = ExtResource("19_oogyp")
+
+[node name="ShieldBreak" type="AudioStreamPlayer" parent="." unique_id=1027365067]
+stream = ExtResource("20_cwc1i")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=426852991]
+stream = ExtResource("22_kv7b7")
+
+[node name="Spike_Visual" type="Sprite2D" parent="." unique_id=1851559022]
+visible = false
+modulate = Color(1, 1, 1, 0)
+scale = Vector2(0.55, 0.55)
+texture = ExtResource("23_057dr")
+
+[node name="Jab_attack_default" type="Sprite2D" parent="." unique_id=955674019]
+visible = false
+modulate = Color(1, 1, 1, 0)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("24_foet7")
+script = ExtResource("25_jqxcu")
+
+[node name="Buff cooldown" type="Timer" parent="." unique_id=846148363]
+wait_time = 5.0

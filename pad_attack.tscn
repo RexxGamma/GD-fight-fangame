@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b0gng0cpla7of"]
+
+[ext_resource type="Script" uid="uid://bd2psgcc1gifw" path="res://pad_attack.gd" id="1_tgstn"]
+[ext_resource type="Texture2D" uid="uid://clihu7xcxrgd7" path="res://GD assets/bump_02_001.png" id="2_r0efa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_36kv6"]
+size = Vector2(51, 14)
+
+[node name="Pad_attack" type="Area2D" unique_id=1085730119]
+collision_layer = 32
+collision_mask = 17
+script = ExtResource("1_tgstn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1578603039]
+texture = ExtResource("2_r0efa")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=505225323]
+modulate = Color(0.97101325, 0, 0.45795566, 1)
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_36kv6")

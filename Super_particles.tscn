@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://ceosmqw1vxpi2"]
+
+[ext_resource type="Script" uid="uid://bkgxu20pafsw6" path="res://Super_particles.gd" id="1_7lv1v"]
+[ext_resource type="Texture2D" uid="uid://d3dii15ept7xy" path="res://White_Square_Sharp_Borders.png" id="2_1d1iw"]
+
+[node name="Orbit" type="Node2D" unique_id=1799942689]
+script = ExtResource("1_7lv1v")
+
+[node name="Particle1" type="Sprite2D" parent="." unique_id=1021368284]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_1d1iw")
+
+[node name="Particle2" type="Sprite2D" parent="." unique_id=1516758573]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_1d1iw")
+
+[node name="Particle3" type="Sprite2D" parent="." unique_id=391606401]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_1d1iw")
+
+[node name="Particle4" type="Sprite2D" parent="." unique_id=582168219]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_1d1iw")
+
+[node name="Particle5" type="Sprite2D" parent="." unique_id=1471891525]
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("2_1d1iw")

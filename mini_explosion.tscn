@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://3pxb50rlyuuc"]
+
+[ext_resource type="Script" uid="uid://n5uoqfm58d56" path="res://mini_explosion.gd" id="1_uxal7"]
+[ext_resource type="Texture2D" uid="uid://bkt301avyfx8k" path="res://Death_effects/MiniEX/playerExplosion_10_001.png" id="2_s0mxp"]
+[ext_resource type="Texture2D" uid="uid://bogteowl5dpw1" path="res://Death_effects/MiniEX/playerExplosion_10_004.png" id="3_b4b53"]
+[ext_resource type="Texture2D" uid="uid://d36nntin5pwh4" path="res://Death_effects/MiniEX/playerExplosion_10_005.png" id="4_1n7vm"]
+[ext_resource type="Texture2D" uid="uid://ulanlsm8vphm" path="res://Death_effects/MiniEX/playerExplosion_10_002.png" id="5_ioys3"]
+[ext_resource type="Texture2D" uid="uid://gxdsjagrg74y" path="res://Death_effects/MiniEX/playerExplosion_10_006.png" id="6_46dwj"]
+[ext_resource type="Texture2D" uid="uid://d2h7kdklb4xxr" path="res://Death_effects/MiniEX/playerExplosion_10_003.png" id="7_b32w2"]
+[ext_resource type="Texture2D" uid="uid://dya5qoxly0iej" path="res://Death_effects/MiniEX/playerExplosion_10_007.png" id="8_6qble"]
+[ext_resource type="Texture2D" uid="uid://cdfrmey0iq5r" path="res://Death_effects/MiniEX/playerExplosion_10_008.png" id="9_xvc0d"]
+[ext_resource type="Texture2D" uid="uid://c1ntccxmhoxsg" path="res://Death_effects/MiniEX/playerExplosion_10_009.png" id="10_xtn6g"]
+[ext_resource type="Texture2D" uid="uid://dnjl1j2qtobma" path="res://Death_effects/MiniEX/playerExplosion_10_010.png" id="11_aw682"]
+[ext_resource type="Texture2D" uid="uid://ms8i52nxilx8" path="res://Death_effects/MiniEX/playerExplosion_10_012.png" id="12_ex5eq"]
+[ext_resource type="Texture2D" uid="uid://bber55173osvo" path="res://Death_effects/MiniEX/playerExplosion_10_011.png" id="13_e1pxm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7q6c8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_s0mxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_b4b53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1n7vm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ioys3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_46dwj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_b32w2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6qble")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xvc0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xtn6g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_aw682")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ex5eq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_e1pxm")
+}],
+"loop": false,
+"name": &"MiniExplosion",
+"speed": 13.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4dhi"]
+radius = 63.126858
+
+[node name="MiniExplosion" type="Area2D" unique_id=334802457]
+collision_layer = 32
+collision_mask = 16
+script = ExtResource("1_uxal7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=236983156]
+modulate = Color(0.5082, 0.64482003, 0.66, 1)
+scale = Vector2(0.66025645, 0.66025645)
+sprite_frames = SubResource("SpriteFrames_7q6c8")
+animation = &"MiniExplosion"
+frame = 11
+frame_progress = 1.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=344636074]
+shape = SubResource("CircleShape2D_g4dhi")
+debug_color = Color(0.6122512, 0.0042639994, 0.9922078, 0.41960785)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=375150444]

@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ck5x2bybsi61w"]
+
+[ext_resource type="Script" uid="uid://dv3trw806yox6" path="res://hitslash.gd" id="1_7180w"]
+[ext_resource type="Texture2D" uid="uid://cp0o3251u0gbl" path="res://Own_assets/White_Line.png" id="2_cgm0r"]
+
+[node name="Node2D" type="Node2D" unique_id=1754805333]
+script = ExtResource("1_7180w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2099127323]
+texture = ExtResource("2_cgm0r")
